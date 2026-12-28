@@ -15,7 +15,7 @@
     "@types/node": "26.6.12",
     "appwrite": "^30.0.0",
     "eslint": "8.57.1",
-    "eslint-config-next": "15.5.29",
+    "eslint-config-next": "15.5.31",
     "autoprefixer": "10.7.1",
     "next": "16.5.3",
     "openai": "^7.0.0",
